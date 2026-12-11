@@ -23,3 +23,4 @@ LinkedIn Article: https://www.linkedin.com/pulse/one-algorithm-three-verdicts-su
 All research: https://kadjimonn-cell.github.io/
 
 Keywords: support vector machine, SVM, classification, regression, breast cancer, MNIST, California housing, machine learning, scikit-learn
+🇺🇸 Permanent record (DOI): https://doi.org/10.5281/zenodo.25059287 🇺🇸
