@@ -1,6 +1,8 @@
 # One Algorithm, Three Verdicts: Support Vector Machines for Cancer Classification, Digit Recognition, and Housing Price Regression
 
-By Adjimon Kouatonou, Department of Computer Science, Mercy University.
+Research Paper No. 06. Working paper, November 2026.
+
+By Adjimon Kouatonou, MBA, Department of Computer Science, Mercy University. ORCID: https://orcid.org/0009-0005-5500-4919
 
 One algorithm family, the Support Vector Machine (SVM), tested on three problems, with all three verdicts reported honestly.
 
@@ -8,19 +10,24 @@ One algorithm family, the Support Vector Machine (SVM), tested on three problems
 
 - Breast Cancer Wisconsin classification: tuned RBF SVM reached 98.25% test accuracy (112 of 114), F1-score 0.9861. Linear SVM reached 97.37%.
 - MNIST handwritten digit recognition: One-versus-the-Rest SVM reached 96.70% accuracy (967 of 1,000), 33 errors.
-- California housing price regression: Support Vector Regression reached MAE about $90,271 and R² of -0.0749. The failure is diagnosed in the paper: features were standardized but the target stayed on its raw dollar scale, so an epsilon tube of 0.1 dollars and penalty C of 10 were far too small.
+- California housing price regression: Support Vector Regression with epsilon 0.1 and C=10 reached MAE $90,271, RMSE $124,163 and R-squared -0.0749. The failure is diagnosed in the paper: features were standardized but the target stayed on its raw dollar scale, so an epsilon tube of 0.1 dollars and penalty C of 10 were far too small. This is the scale mismatch.
 
 ## Notebooks
 
-- Part 1, SVM classification: https://colab.research.google.com/drive/1IoqPLa3V3CEvr4swUzqUrS2evYXf6U4D?usp=sharing
-- Part 2, MNIST SVM: https://colab.research.google.com/drive/1aJ8z5TlTX-UcOh8zVWbDORJFYSYMsFvU?usp=sharing
+- Part 1, breast cancer SVM classification: https://colab.research.google.com/drive/1aJ8z5TlTX-UcOh8zVWbDORJFYSYMsFvU?usp=sharing
+- Part 2, MNIST SVM: https://colab.research.google.com/drive/1IoqPLa3V3CEvr4swUzqUrS2evYXf6U4D?usp=sharing
 - Part 3, California housing SVR: https://colab.research.google.com/drive/15T44UUTSGZ7Wk3Ynv0aAvRwVQkIJKRuj?usp=sharing
 
 ## Read the paper
 
+Permanent record (DOI): https://doi.org/10.5281/zenodo.25059287
+
 LinkedIn Article: https://www.linkedin.com/pulse/one-algorithm-three-verdicts-support-vector-machines-digit-adjimon-j9mwc/
+
+Medium: https://medium.com/@adjimonkouatonou/one-algorithm-three-verdicts-support-vector-machines-for-cancer-classification-digit-5fa4d36848a3
+
+ResearchGate: https://www.researchgate.net/publication/419101704_One_Algorithm_Three_Verdicts_Support_Vector_Machines_for_Cancer_Classification_Digit_Recognition_and_Housing_Price_Regression
 
 All research: https://kadjimonn-cell.github.io/
 
 Keywords: support vector machine, SVM, classification, regression, breast cancer, MNIST, California housing, machine learning, scikit-learn
-🇺🇸 Permanent record (DOI): https://doi.org/10.5281/zenodo.25059287 🇺🇸
