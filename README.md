@@ -20,7 +20,7 @@ One algorithm family, the Support Vector Machine (SVM), tested on three problems
 
 ## Read the paper
 
-Permanent record (DOI): https://doi.org/10.5281/zenodo.25059287
+Permanent record (DOI): https://doi.org/10.5281/zenodo.25168293
 
 LinkedIn Article: https://www.linkedin.com/pulse/one-algorithm-three-verdicts-support-vector-machines-digit-adjimon-j9mwc/
 
