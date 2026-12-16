@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "One Algorithm, Three Verdicts: Support Vector Machines for Cancer Classification, Digit Recognition, and Housing Price Regression"
+type: dataset
+version: "v2"
+date-released: "2026-11-30"
+doi: "10.5281/zenodo.25168293"
+url: "https://doi.org/10.5281/zenodo.25168293"
+repository-code: "https://github.com/kadjimonn-cell/svm-three-verdicts"
+license: CC-BY-4.0
+authors:
+  - family-names: Kouatonou
+    given-names: Adjimon
+    name-suffix: MBA
+    affiliation: Mercy University
+    orcid: "https://orcid.org/0009-0005-5500-4919"
+keywords:
+  - support vector machines
+  - breast cancer classification
+  - MNIST
+  - support vector regression
+  - California housing
+  - machine learning
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25168293"
+    description: "Current version DOI (v2, 2026-12-13)"
+  - type: doi
+    value: "10.5281/zenodo.25059286"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25059287"
+    description: "Version 1 DOI (2026-11-30)"
