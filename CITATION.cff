@@ -4,8 +4,8 @@ title: "One Algorithm, Three Verdicts: Support Vector Machines for Cancer Classi
 type: dataset
 version: "v2"
 date-released: "2026-11-30"
-doi: "10.5281/zenodo.25168293"
-url: "https://doi.org/10.5281/zenodo.25168293"
+doi: "10.5281/zenodo.25428232"
+url: "https://doi.org/10.5281/zenodo.25428232"
 repository-code: "https://github.com/kadjimonn-cell/svm-three-verdicts"
 license: CC-BY-4.0
 authors:
@@ -23,7 +23,7 @@ keywords:
   - machine learning
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25168293"
+    value: "10.5281/zenodo.25428232"
     description: "Current version DOI (v2, 2026-12-13)"
   - type: doi
     value: "10.5281/zenodo.25059286"
