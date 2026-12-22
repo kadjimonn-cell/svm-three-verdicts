@@ -20,7 +20,7 @@ One algorithm family, the Support Vector Machine (SVM), tested on three problems
 
 ## Read the paper
 
-Permanent record (DOI): https://doi.org/10.5281/zenodo.25168293
+Permanent record (DOI): https://doi.org/10.5281/zenodo.25428232
 
 LinkedIn Article: https://www.linkedin.com/pulse/one-algorithm-three-verdicts-support-vector-machines-digit-adjimon-j9mwc/
 
@@ -36,7 +36,7 @@ Keywords: support vector machine, SVM, classification, regression, breast cancer
 ## Publication details
 
 - Research Paper No. 06, 5 pages (pages 1-5). Paper dated November 2026; first published on Zenodo 30 November 2026 (v1), current version v2 published 13 December 2026.
-- Current DOI: https://doi.org/10.5281/zenodo.25168293
+- Current DOI: https://doi.org/10.5281/zenodo.25428232
 - Concept DOI (all versions): https://doi.org/10.5281/zenodo.25059286
 - Version 1 DOI: https://doi.org/10.5281/zenodo.25059287
 - Academia.edu: https://www.academia.edu/183970608/One_Algorithm_Three_Verdicts_Support_Vector_Machines_for_Cancer_Classification_Digit_Recognition_and_Housing_Price_Regression
